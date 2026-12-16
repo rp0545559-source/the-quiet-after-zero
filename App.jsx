@@ -1023,7 +1023,7 @@ export default function App() {
           </h1>
 
           {/* Sub-Hook */}
-          <p className="rounded-2xl bg-white border-2 border-slate-200 px-5 py-4 sm:px-6 sm:py-5 font-mono text-xs sm:text-[13px] font-bold tracking-wider uppercase text-black leading-[1.85] shadow-sm mb-8">
+          <p className="rounded-2xl bg-white border-2 border-yellow-400 px-5 py-4 sm:px-6 sm:py-5 font-sans text-[16px] sm:text-[18px] font-normal text-red-600 leading-relaxed shadow-sm mb-8 selection:bg-red-100 selection:text-red-900">
             One unfinished app. Months of debt and silent tears. Over $500 in AI that lifted the debt. A quiet break in the hills that calmed my mind and deepened our love. And a fresh start I am finally ready for.
           </p>
 
