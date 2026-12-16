@@ -173,12 +173,6 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
           className="w-12 h-12 sm:w-14 sm:h-14 shrink-0"
           aria-hidden="true"
         >
-          <defs>
-            <linearGradient id="ch1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor={accent} stopOpacity="0.9" />
-              <stop offset="100%" stopColor={secondary} stopOpacity="0.25" />
-            </linearGradient>
-          </defs>
           <rect
             x="10"
             y="12"
@@ -186,30 +180,30 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
             height="40"
             rx="8"
             fill="none"
-            stroke="url(#ch1Grad)"
-            strokeWidth="1.75"
+            stroke="#0F172A"
+            strokeWidth="2"
           />
           <line
             x1="10"
             y1="22"
             x2="54"
             y2="22"
-            stroke={accent}
+            stroke="#0F172A"
             strokeOpacity="0.45"
             strokeWidth="1.5"
           />
-          <circle cx="16" cy="17" r="1.5" fill={accent} />
-          <circle cx="21" cy="17" r="1.5" fill={accent} fillOpacity="0.6" />
+          <circle cx="16" cy="17" r="1.5" fill="#DC2626" />
+          <circle cx="21" cy="17" r="1.5" fill="#16A34A" />
           <path
             d="M20 32 H38 M20 38 H30"
-            stroke={accent}
-            strokeWidth="1.75"
+            stroke="#0F172A"
+            strokeWidth="2"
             strokeLinecap="round"
           />
           <path
             d="M36 36 L46 46"
-            stroke={accent}
-            strokeWidth="1.75"
+            stroke="#DC2626"
+            strokeWidth="2"
             strokeLinecap="round"
             strokeDasharray="2 3"
           />
@@ -226,31 +220,31 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
           <path
             d="M8 22 C20 18, 28 32, 56 36"
             fill="none"
-            stroke={accent}
-            strokeWidth="1.75"
+            stroke="#0F172A"
+            strokeWidth="2"
             strokeLinecap="round"
           />
           <path
             d="M8 32 C22 28, 30 42, 56 46"
             fill="none"
-            stroke={secondary}
-            strokeOpacity="0.65"
-            strokeWidth="1.75"
+            stroke="#DC2626"
+            strokeOpacity="0.85"
+            strokeWidth="2"
             strokeLinecap="round"
           />
           <path
             d="M12 44 H52"
             fill="none"
-            stroke={accent}
+            stroke="#0F172A"
             strokeOpacity="0.35"
             strokeWidth="1.5"
             strokeDasharray="3 4"
           />
-          <circle cx="38" cy="40" r="3" fill={secondary} fillOpacity="0.8" />
+          <circle cx="38" cy="40" r="3" fill="#DC2626" />
         </svg>
       );
     case 2:
-      // Near-Black Quiet Horizon with a Thin Amber Flatline (0m)
+      // Quiet Horizon with a Thin Red Flatline (0m)
       return (
         <svg
           viewBox="0 0 64 64"
@@ -263,29 +257,29 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
             width="48"
             height="36"
             rx="8"
-            fill="#050811"
-            stroke={accent}
-            strokeOpacity="0.3"
-            strokeWidth="1.25"
+            fill="#F8FAFC"
+            stroke="#0F172A"
+            strokeOpacity="0.4"
+            strokeWidth="1.5"
           />
           <line
             x1="12"
             y1="40"
             x2="52"
             y2="40"
-            stroke={accent}
-            strokeWidth="2"
+            stroke="#DC2626"
+            strokeWidth="2.5"
             strokeLinecap="round"
           />
-          <circle cx="32" cy="40" r="2.75" fill={accent} />
+          <circle cx="32" cy="40" r="3" fill="#DC2626" />
           <line
             x1="32"
             y1="22"
             x2="32"
             y2="34"
-            stroke={accent}
-            strokeOpacity="0.35"
-            strokeWidth="1.25"
+            stroke="#0F172A"
+            strokeOpacity="0.4"
+            strokeWidth="1.5"
             strokeDasharray="2 3"
           />
         </svg>
@@ -301,24 +295,24 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
           <path
             d="M10 46 L26 24 L36 34 L52 20"
             fill="none"
-            stroke={accent}
-            strokeWidth="2"
+            stroke="#16A34A"
+            strokeWidth="2.2"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          <circle cx="26" cy="24" r="3" fill={accent} />
+          <circle cx="26" cy="24" r="3" fill="#16A34A" />
           <circle
             cx="36"
             cy="34"
-            r="2.5"
-            fill="#0B1120"
-            stroke={accent}
-            strokeWidth="1.75"
+            r="2.8"
+            fill="#FFFFFF"
+            stroke="#DC2626"
+            strokeWidth="2"
           />
           <path
             d="M52 14 V26 M46 20 H58"
-            stroke={accent}
-            strokeWidth="1.5"
+            stroke="#0F172A"
+            strokeWidth="1.8"
             strokeLinecap="round"
           />
         </svg>
@@ -331,26 +325,20 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
           className="w-12 h-12 sm:w-14 sm:h-14 shrink-0"
           aria-hidden="true"
         >
-          <defs>
-            <linearGradient id="ch5Sun" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stopColor="#F59E0B" stopOpacity="0.95" />
-              <stop offset="100%" stopColor="#38BDF8" stopOpacity="0.3" />
-            </linearGradient>
-          </defs>
-          <circle cx="32" cy="21" r="7" fill="url(#ch5Sun)" />
+          <circle cx="32" cy="21" r="7" fill="#DC2626" fillOpacity="0.9" />
           <path
             d="M10 42 L25 24 L35 35 L43 26 L54 42"
             fill="none"
-            stroke="#F59E0B"
-            strokeWidth="1.85"
+            stroke="#0F172A"
+            strokeWidth="2"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
           <path
             d="M12 48 Q22 44, 32 48 T52 48"
             fill="none"
-            stroke="#38BDF8"
-            strokeWidth="1.75"
+            stroke="#16A34A"
+            strokeWidth="2"
             strokeLinecap="round"
           />
         </svg>
@@ -367,18 +355,17 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
           <path
             d="M12 44 A20 20 0 0 1 52 44"
             fill="none"
-            stroke={accent}
-            strokeOpacity="0.4"
-            strokeWidth="1.5"
+            stroke="#DC2626"
+            strokeOpacity="0.55"
+            strokeWidth="1.8"
           />
           <line
             x1="10"
             y1="44"
             x2="54"
             y2="44"
-            stroke="#FFFFFF"
-            strokeOpacity="0.6"
-            strokeWidth="1.75"
+            stroke="#0F172A"
+            strokeWidth="2"
             strokeLinecap="round"
           />
           <line
@@ -386,8 +373,8 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
             y1="44"
             x2="22"
             y2="28"
-            stroke={accent}
-            strokeWidth="2.2"
+            stroke="#16A34A"
+            strokeWidth="2.5"
             strokeLinecap="round"
           />
           <line
@@ -395,8 +382,8 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
             y1="44"
             x2="32"
             y2="20"
-            stroke="#FFFFFF"
-            strokeWidth="2.2"
+            stroke="#0F172A"
+            strokeWidth="2.5"
             strokeLinecap="round"
           />
           <line
@@ -404,11 +391,11 @@ const ChapterEmblem = ({ index, accent, secondary }) => {
             y1="44"
             x2="42"
             y2="26"
-            stroke={accent}
-            strokeWidth="2.2"
+            stroke="#16A34A"
+            strokeWidth="2.5"
             strokeLinecap="round"
           />
-          <circle cx="32" cy="15" r="2" fill={accent} />
+          <circle cx="32" cy="14" r="2.5" fill="#DC2626" />
         </svg>
       );
   }
@@ -481,13 +468,13 @@ const HeroElevationCurve = () => {
   ];
 
   return (
-    <div className="relative w-full rounded-2xl border border-slate-800/90 bg-[#080D1A]/90 p-3 sm:p-5 shadow-2xl overflow-hidden">
-      <div className="flex items-center justify-between text-xs font-mono text-slate-400 mb-2 px-1">
+    <div className="relative w-full rounded-2xl border-2 border-slate-300 bg-white p-3 sm:p-5 shadow-xl overflow-hidden">
+      <div className="flex items-center justify-between text-xs font-mono font-bold text-black mb-2 px-1">
         <span className="flex items-center gap-1.5">
-          <Mountain className="w-3.5 h-3.5 text-sky-400" />
+          <Mountain className="w-3.5 h-3.5 text-black" />
           <span>2026 ELEVATION LOG</span>
         </span>
-        <span className="text-slate-500">0 m → 2,084 m</span>
+        <span className="text-black font-bold">0 m → 2,084 m</span>
       </div>
 
       <svg
@@ -504,38 +491,29 @@ const HeroElevationCurve = () => {
             <stop offset="50%" stopColor="#D97706" />
             <stop offset="66%" stopColor="#2DD4BF" />
             <stop offset="86%" stopColor="#F59E0B" />
-            <stop offset="100%" stopColor="#FDE68A" />
+            <stop offset="100%" stopColor="#16A34A" />
           </linearGradient>
 
           <linearGradient id="yearAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.16" />
-            <stop offset="55%" stopColor="#F59E0B" stopOpacity="0.06" />
-            <stop offset="100%" stopColor="#0B1120" stopOpacity="0" />
+            <stop offset="0%" stopColor="#0F172A" stopOpacity="0.08" />
+            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
           </linearGradient>
-
-          <filter id="glowPoint" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="3.5" result="blur" />
-            <feMerge>
-              <feMergeNode in="blur" />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
         </defs>
 
         {/* Subtle dashed topographic contour lines */}
-        <g stroke="#1E293B" strokeWidth="1" strokeDasharray="4 6" fill="none">
+        <g stroke="#CBD5E1" strokeWidth="1.2" strokeDasharray="4 6" fill="none">
           <path d="M 16 58 Q 220 48, 420 62 T 744 54" />
           <path d="M 16 110 Q 240 122, 440 104 T 744 114" />
           <path d="M 16 170 Q 200 158, 410 176 T 744 166" />
-          <line x1="16" y1="228" x2="744" y2="228" stroke="#D97706" strokeOpacity="0.22" />
+          <line x1="16" y1="228" x2="744" y2="228" stroke="#DC2626" strokeOpacity="0.35" />
         </g>
 
         {/* Left axis altitude markers */}
-        <g fill="#64748B" fontSize="11" fontFamily="monospace">
+        <g fill="#000000" fontSize="11" fontWeight="700" fontFamily="monospace">
           <text x="10" y="54">2,084m</text>
           <text x="10" y="106">1,200m</text>
           <text x="10" y="166">600m</text>
-          <text x="10" y="224" fill="#D97706" fillOpacity="0.85">0m</text>
+          <text x="10" y="224">0m</text>
         </g>
 
         {/* Soft area fill under elevation path */}
@@ -546,12 +524,12 @@ const HeroElevationCurve = () => {
           d={curvePath}
           fill="none"
           stroke="url(#yearStrokeGrad)"
-          strokeWidth="3.2"
+          strokeWidth="3.5"
           strokeLinecap="round"
           className="hero-elevation-path"
         />
 
-        {/* Milestone nodes and clean, readable labels */}
+        {/* Milestone nodes and clean, readable black labels with white halo */}
         {milestones.map((m, idx) => {
           const isBottom = m.labelPos === 'bottom';
           const isBottomRight = m.labelPos === 'bottom-right';
@@ -566,26 +544,30 @@ const HeroElevationCurve = () => {
                 y1={m.y}
                 x2={m.x}
                 y2={242}
-                stroke={m.color}
-                strokeOpacity="0.16"
+                stroke="#CBD5E1"
                 strokeDasharray="2 3"
               />
               <circle
                 cx={m.x}
                 cy={m.y}
-                r="4.8"
-                fill="#0B1120"
-                stroke={m.color}
-                strokeWidth="2.2"
-                filter="url(#glowPoint)"
+                r="5.2"
+                fill="#DC2626"
+                stroke="#991B1B"
+                strokeWidth="2"
               />
               <text
                 x={isBottomRight ? m.x + 12 : m.x}
                 y={labelY}
                 textAnchor={textAnchor}
-                fill="#F1F5F9"
+                fill="#000000"
                 fontSize="13"
-                fontWeight="600"
+                fontWeight="700"
+                style={{
+                  paintOrder: 'stroke',
+                  stroke: '#FFFFFF',
+                  strokeWidth: 4,
+                  strokeLinejoin: 'round',
+                }}
               >
                 {m.label}
               </text>
@@ -593,9 +575,16 @@ const HeroElevationCurve = () => {
                 x={isBottomRight ? m.x + 12 : m.x}
                 y={subY}
                 textAnchor={textAnchor}
-                fill={m.color}
+                fill="#000000"
                 fontSize="12"
+                fontWeight="700"
                 fontFamily="monospace"
+                style={{
+                  paintOrder: 'stroke',
+                  stroke: '#FFFFFF',
+                  strokeWidth: 4,
+                  strokeLinejoin: 'round',
+                }}
               >
                 {m.sub}
               </text>
@@ -629,16 +618,15 @@ const StickyMiniCurve = ({ activeIndex, accentHex }) => {
       <path
         d="M 6 21 C 10 19, 12 12, 16 12 C 22 12, 27 24, 34 24 C 41 24, 46 29, 52 29 C 58 29, 64 17, 70 17 C 78 17, 83 6, 90 6 C 98 6, 102 9, 108 9 L 118 9"
         fill="none"
-        stroke="#334155"
-        strokeWidth="1.75"
+        stroke="#CBD5E1"
+        strokeWidth="2"
         strokeLinecap="round"
       />
       <path
         d="M 6 21 C 10 19, 12 12, 16 12 C 22 12, 27 24, 34 24 C 41 24, 46 29, 52 29 C 58 29, 64 17, 70 17 C 78 17, 83 6, 90 6 C 98 6, 102 9, 108 9 L 118 9"
         fill="none"
-        stroke={accentHex}
-        strokeOpacity="0.65"
-        strokeWidth="1.75"
+        stroke="#16A34A"
+        strokeWidth="2"
         strokeLinecap="round"
       />
       {/* Cross-browser GPU-accelerated SVG <g> transform transition */}
@@ -652,18 +640,16 @@ const StickyMiniCurve = ({ activeIndex, accentHex }) => {
           cx="0"
           cy="0"
           r="6.5"
-          fill={accentHex}
-          fillOpacity="0.26"
-          style={{ transition: 'fill 0.4s ease' }}
+          fill="#DC2626"
+          fillOpacity="0.22"
         />
         <circle
           cx="0"
           cy="0"
           r="3.2"
-          fill={accentHex}
-          stroke="#0B1120"
+          fill="#DC2626"
+          stroke="#991B1B"
           strokeWidth="1.2"
-          style={{ transition: 'fill 0.4s ease' }}
         />
       </g>
     </svg>
@@ -715,40 +701,31 @@ const LessonSpotlightCard = () => {
       aria-labelledby="lesson-spotlight-heading"
       className="py-10 sm:py-14 border-t border-slate-800/80"
     >
-      <div className="relative rounded-2xl border border-amber-400/35 bg-gradient-to-br from-[#16151E]/95 via-[#111523]/95 to-[#0B1120] p-6 sm:p-9 shadow-2xl overflow-hidden">
-        {/* Warm sunrise-gold ambient radial glow */}
-        <div
-          className="pointer-events-none absolute -top-20 -right-20 w-72 h-72 rounded-full opacity-25 blur-3xl"
-          style={{
-            background: 'radial-gradient(circle, #F59E0B 0%, transparent 70%)',
-          }}
-          aria-hidden="true"
-        />
-
+      <div className="relative rounded-2xl border-2 border-red-600 bg-white p-6 sm:p-9 shadow-2xl overflow-hidden">
         <div className="relative z-10">
           {/* Eyebrow Badge */}
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-400/30 bg-amber-400/10 text-amber-300 font-mono text-xs tracking-wider uppercase mb-5">
-            <Sparkles className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border-2 border-red-600 bg-white text-black font-mono font-bold text-xs tracking-wider uppercase mb-5">
+            <Sparkles className="w-3.5 h-3.5 text-red-600 shrink-0" />
             <span>WHAT 2026 TAUGHT ME • RAVI PRAKASH</span>
           </div>
 
           {/* Headline */}
           <h2
             id="lesson-spotlight-heading"
-            className="text-2xl sm:text-3xl font-bold text-white tracking-tight leading-snug mb-6"
+            className="text-2xl sm:text-3xl font-bold text-black tracking-tight leading-snug mb-6"
           >
             The Lesson I Learned the Hard Way: Love Needs Dignity, and Dignity Needs Money
           </h2>
 
           {/* 3 Clean Verbatim Paragraphs */}
-          <div className="space-y-4 text-[16px] sm:text-[17px] text-slate-200 leading-[1.8] mb-7">
+          <div className="space-y-4 text-[16px] sm:text-[17px] text-black leading-[1.8] mb-7">
             <p>
               People say money cannot buy happiness. After 2026, I know they only tell half the truth.
             </p>
             <p>
               Money may not buy happiness directly, but it buys you time to breathe, protects your confidence, and frees you from helplessness. When you have no money, watching the person you love go without basic needs breaks your heart from the inside.
             </p>
-            <p className="font-medium text-amber-100">
+            <p className="font-bold text-black">
               Love is essential—but money matters just as much. At least enough to live with self-respect and dignity.
             </p>
           </div>
@@ -757,16 +734,20 @@ const LessonSpotlightCard = () => {
           <button
             type="button"
             onClick={handleCopyLesson}
-            className="min-h-[46px] px-5 py-2.5 rounded-xl border border-amber-400/35 bg-amber-400/15 hover:bg-amber-400/25 text-amber-200 text-[15px] font-medium inline-flex items-center justify-center gap-2 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300"
+            className={`min-h-[46px] px-5 py-2.5 rounded-xl border-2 text-[15px] font-bold inline-flex items-center justify-center gap-2 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 ${
+              copiedLesson
+                ? 'bg-green-600 border-green-700 text-white'
+                : 'bg-yellow-400 hover:bg-yellow-300 border-red-600/30 text-red-600'
+            }`}
           >
             {copiedLesson ? (
               <>
-                <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span className="text-emerald-300">Copied!</span>
+                <Check className="w-4 h-4 text-white shrink-0" />
+                <span>Copied!</span>
               </>
             ) : (
               <>
-                <Copy className="w-4 h-4 text-amber-300 shrink-0" />
+                <Copy className="w-4 h-4 text-red-600 shrink-0" />
                 <span>Copy This Lesson</span>
               </>
             )}
@@ -938,23 +919,16 @@ export default function App() {
       {/* 2. STICKY LIVE ELEVATION BAR */}
       <header
         aria-label="Live Elevation Tracker"
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 border-b border-slate-800/80 bg-[#0B1120]/90 backdrop-blur-md ${
+        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 border-b-2 border-red-600 bg-white/95 backdrop-blur-md ${
           showStickyBar
-            ? 'translate-y-0 opacity-100 shadow-lg shadow-black/40'
+            ? 'translate-y-0 opacity-100 shadow-lg shadow-black/25'
             : '-translate-y-full opacity-0 pointer-events-none'
         }`}
       >
         <div className="max-w-4xl mx-auto px-3 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
           {/* Left: Always-Visible Live Elevation Badge + Mini Curve */}
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-            <span
-              className="font-mono text-xs sm:text-[13px] font-semibold px-2.5 py-1 rounded-md border transition-colors duration-500 truncate"
-              style={{
-                color: activeChapter.accentHex,
-                borderColor: activeChapter.borderGlow,
-                backgroundColor: 'rgba(15, 23, 42, 0.85)',
-              }}
-            >
+            <span className="font-mono text-xs sm:text-[13px] font-bold px-2.5 py-1 rounded-md border-2 border-red-600 bg-white text-black truncate">
               {activeChapter.shortNum} / 06 • {activeChapter.stickyLevel}
             </span>
 
@@ -980,14 +954,14 @@ export default function App() {
                     onClick={() => scrollToElement(chapterRefs.current[idx])}
                     aria-label={`Jump to Chapter ${ch.shortNum}: ${ch.title}`}
                     title={`Chapter ${ch.shortNum}: ${ch.title}`}
-                    className="min-w-[32px] min-h-[44px] flex items-center justify-center rounded-lg hover:bg-slate-800/60 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                    className="min-w-[32px] min-h-[44px] flex items-center justify-center rounded-lg hover:bg-slate-200/70 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600"
                   >
                     <span
                       className="block rounded-full transition-all duration-300"
                       style={{
                         width: isActive ? '16px' : '6px',
                         height: '6px',
-                        backgroundColor: isActive ? ch.accentHex : '#475569',
+                        backgroundColor: isActive ? '#DC2626' : '#94A3B8',
                       }}
                     />
                   </button>
@@ -1001,7 +975,7 @@ export default function App() {
               onClick={() =>
                 scrollToElement(document.getElementById('your-2026-card'))
               }
-              className="min-h-[44px] px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-[13px] font-medium border border-amber-400/30 bg-amber-400/10 hover:bg-amber-400/20 text-amber-200 flex items-center gap-1 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-300 shrink-0"
+              className="min-h-[44px] px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-[13px] font-bold border-2 border-red-600/30 bg-yellow-400 hover:bg-yellow-300 text-red-600 flex items-center gap-1 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 shrink-0"
             >
               <span>Your 2026 Card ↓</span>
             </button>
@@ -1010,20 +984,17 @@ export default function App() {
             <button
               type="button"
               onClick={handleGlobalToggle}
-              className="min-h-[44px] px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-[13px] font-medium border border-slate-700/90 bg-slate-900/90 hover:bg-slate-800 text-slate-200 flex items-center gap-1.5 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 shrink-0"
+              className="min-h-[44px] px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-[13px] font-bold border border-green-700 bg-green-600 hover:bg-green-700 text-white flex items-center gap-1.5 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-green-500 shrink-0"
             >
               {allInside ? (
                 <>
-                  <Eye className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                  <Eye className="w-3.5 h-3.5 text-white shrink-0" />
                   <span className="hidden sm:inline">Show All: Outside View</span>
                   <span className="sm:hidden">Outside View</span>
                 </>
               ) : (
                 <>
-                  <Heart
-                    className="w-3.5 h-3.5 shrink-0"
-                    style={{ color: activeChapter.accentHex }}
-                  />
+                  <Heart className="w-3.5 h-3.5 text-white shrink-0" />
                   <span className="hidden sm:inline">Show All: Inside Reality</span>
                   <span className="sm:hidden">Inside Reality</span>
                 </>
@@ -1041,8 +1012,8 @@ export default function App() {
           className="pt-10 sm:pt-16 pb-14 sm:pb-20 border-b border-slate-800/80"
         >
           {/* Eyebrow */}
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-sky-400/25 bg-sky-400/10 text-sky-300 font-mono text-xs tracking-wider uppercase mb-5">
-            <Compass className="w-3.5 h-3.5 text-sky-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border-2 border-slate-200 bg-white text-black font-mono text-xs sm:text-[13px] font-bold tracking-wider uppercase shadow-sm mb-5">
+            <Compass className="w-4 h-4 text-black shrink-0" />
             <span>THE QUIET AFTER ZERO • RAVI PRAKASH</span>
           </div>
 
@@ -1052,7 +1023,7 @@ export default function App() {
           </h1>
 
           {/* Sub-Hook */}
-          <p className="text-lg sm:text-xl text-slate-300 font-normal leading-relaxed mb-8">
+          <p className="rounded-2xl bg-white border-2 border-slate-200 px-5 py-4 sm:px-6 sm:py-5 font-mono text-xs sm:text-[13px] font-bold tracking-wider uppercase text-black leading-[1.85] shadow-sm mb-8">
             One unfinished app. Months of debt and silent tears. Over $500 in AI that lifted the debt. A quiet break in the hills that calmed my mind and deepened our love. And a fresh start I am finally ready for.
           </p>
 
@@ -1063,35 +1034,15 @@ export default function App() {
 
           {/* 4 Stat Pills */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 mb-9">
-            {statPills.map((pill, i) => {
-              const pillAccents = [
-                'border-sky-400/25 text-sky-200 bg-sky-950/30',
-                'border-teal-400/25 text-teal-200 bg-teal-950/30',
-                'border-amber-400/25 text-amber-200 bg-amber-950/30',
-                'border-yellow-200/25 text-amber-100 bg-slate-900/80',
-              ];
-              return (
-                <div
-                  key={pill}
-                  className={`flex items-center gap-2.5 px-4 py-3 rounded-xl border text-[15px] font-medium ${pillAccents[i]}`}
-                >
-                  <span
-                    className="w-2 h-2 rounded-full shrink-0"
-                    style={{
-                      backgroundColor:
-                        i === 0
-                          ? '#38BDF8'
-                          : i === 1
-                          ? '#2DD4BF'
-                          : i === 2
-                          ? '#F59E0B'
-                          : '#FDE68A',
-                    }}
-                  />
-                  <span>{pill}</span>
-                </div>
-              );
-            })}
+            {statPills.map((pill) => (
+              <div
+                key={pill}
+                className="flex items-center gap-2.5 px-4 py-3 rounded-xl border border-green-700 bg-green-600 text-white text-[15px] font-semibold shadow-sm"
+              >
+                <span className="w-2 h-2 rounded-full shrink-0 bg-white" />
+                <span>{pill}</span>
+              </div>
+            ))}
           </div>
 
           {/* Primary CTA Button (min 44px height) */}
@@ -1099,10 +1050,10 @@ export default function App() {
             <button
               type="button"
               onClick={() => scrollToElement(chapterRefs.current[0])}
-              className="w-full sm:w-auto min-h-[52px] px-7 py-3.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-semibold text-base flex items-center justify-center gap-2.5 shadow-lg shadow-sky-400/20 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              className="w-full sm:w-auto min-h-[52px] px-7 py-3.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 border-2 border-red-600/30 text-red-600 font-bold text-base flex items-center justify-center gap-2.5 shadow-lg transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <span>Read My 2026</span>
-              <ArrowDown className="w-4 h-4" />
+              <ArrowDown className="w-4 h-4 text-red-600" />
             </button>
           </div>
         </section>
@@ -1147,41 +1098,21 @@ export default function App() {
                   </div>
 
                   {/* Chapter Card Container */}
-                  <div
-                    className="rounded-2xl border bg-[#0E1526]/90 backdrop-blur-sm p-5 sm:p-8 shadow-xl transition-all duration-500"
-                    style={{
-                      borderColor: isInside
-                        ? chapter.borderGlow
-                        : 'rgba(51, 65, 85, 0.75)',
-                      boxShadow: isInside
-                        ? `0 20px 45px -20px ${chapter.bgGlow}`
-                        : '0 10px 30px -15px rgba(0, 0, 0, 0.5)',
-                    }}
-                  >
+                  <div className="rounded-2xl border-2 border-slate-200 bg-white p-5 sm:p-8 shadow-xl transition-all duration-300">
                     {/* Card Top Metadata & Custom Inline SVG Emblem */}
                     <div className="flex items-start justify-between gap-4 mb-5">
                       <div className="space-y-2">
-                        <div className="flex flex-wrap items-center gap-2 font-mono text-xs sm:text-[13px]">
-                          <span
-                            className="font-bold tracking-wider"
-                            style={{ color: chapter.accentHex }}
-                          >
+                        <div className="flex flex-wrap items-center gap-2 font-mono text-xs sm:text-[13px] font-bold text-red-600">
+                          <span className="tracking-wider">
                             {chapter.number}
                           </span>
-                          <span className="text-slate-600">•</span>
-                          <span className="text-slate-400">{chapter.date}</span>
+                          <span>•</span>
+                          <span>{chapter.date}</span>
                         </div>
 
                         {/* Level Badge in Monospace Font */}
                         <div>
-                          <span
-                            className="inline-flex items-center gap-1.5 font-mono text-xs font-medium px-2.5 py-1 rounded-md border"
-                            style={{
-                              color: chapter.accentHex,
-                              borderColor: chapter.borderGlow,
-                              backgroundColor: chapter.bgGlow,
-                            }}
-                          >
+                          <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold px-2.5 py-1 rounded-md border-2 border-red-600 bg-white text-black">
                             <span>{chapter.level}</span>
                           </span>
                         </div>
@@ -1196,31 +1127,36 @@ export default function App() {
                     </div>
 
                     {/* Chapter Title & Italic Hook Line */}
-                    <h2 className="text-2xl sm:text-[1.65rem] font-bold text-white tracking-tight leading-snug mb-2.5">
+                    <h2 className="text-2xl sm:text-[1.65rem] font-bold text-black tracking-tight leading-snug mb-2.5">
                       {chapter.title}
                     </h2>
-                    <p className="text-[16px] sm:text-[17px] italic text-slate-300 leading-relaxed mb-6">
+                    {/* Hook quote line */}
+                    <p className="text-[16px] sm:text-[17px] italic text-neutral-800 leading-relaxed mb-6">
                       “{chapter.hook}”
                     </p>
 
-                    {/* Clean Tactile Segmented Toggle Switch (min 44px height) */}
+                    {/* Clean Tactile Segmented Toggle Switch (5-color style) */}
                     <div
                       role="tablist"
                       aria-label={`Perspective toggle for ${chapter.title}`}
-                      className="grid grid-cols-2 p-1 rounded-xl bg-[#070B14] border border-slate-800/90 mb-6"
+                      className="grid grid-cols-2 gap-1 p-1 rounded-xl bg-black border-2 border-yellow-400 mb-6"
                     >
                       <button
                         type="button"
                         role="tab"
                         aria-selected={!isInside}
                         onClick={() => handleToggleChapter(chapter.id, 'outside')}
-                        className={`min-h-[44px] px-3 py-2 rounded-lg text-[14px] sm:text-[15px] font-medium flex items-center justify-center gap-2 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${
+                        className={`min-h-[44px] px-3 py-2 rounded-lg text-[14px] sm:text-[15px] flex items-center justify-center gap-2 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400 ${
                           !isInside
-                            ? 'bg-slate-800 text-white shadow-sm'
-                            : 'text-slate-400 hover:text-slate-200'
+                            ? 'bg-yellow-400 text-black font-bold border-2 border-red-600 shadow-sm'
+                            : 'bg-black text-white font-medium border border-transparent hover:opacity-90'
                         }`}
                       >
-                        <Eye className="w-4 h-4 shrink-0 opacity-80" />
+                        <Eye
+                          className={`w-4 h-4 shrink-0 ${
+                            !isInside ? 'text-black' : 'text-yellow-400'
+                          }`}
+                        />
                         <span>What People Saw</span>
                       </button>
 
@@ -1229,52 +1165,42 @@ export default function App() {
                         role="tab"
                         aria-selected={isInside}
                         onClick={() => handleToggleChapter(chapter.id, 'inside')}
-                        className={`min-h-[44px] px-3 py-2 rounded-lg text-[14px] sm:text-[15px] font-medium flex items-center justify-center gap-2 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${
+                        className={`min-h-[44px] px-3 py-2 rounded-lg text-[14px] sm:text-[15px] flex items-center justify-center gap-2 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400 ${
                           isInside
-                            ? 'text-slate-950 font-semibold shadow-sm'
-                            : 'text-slate-300 hover:text-white'
+                            ? 'bg-green-600 text-white font-bold border-2 border-red-600 shadow-sm'
+                            : 'bg-white text-black font-medium border border-red-600 hover:bg-neutral-100'
                         }`}
-                        style={{
-                          backgroundColor: isInside
-                            ? chapter.accentHex
-                            : 'transparent',
-                        }}
                       >
-                        <Heart className="w-4 h-4 shrink-0" />
+                        <Heart
+                          className={`w-4 h-4 shrink-0 ${
+                            isInside ? 'text-yellow-300' : 'text-red-600'
+                          }`}
+                        />
                         <span>What It Really Felt Like</span>
                       </button>
                     </div>
 
-                    {/* Corresponding Perspective Narrative Body */}
+                    {/* Corresponding Perspective Narrative Body (Light Panel with Red Border) */}
                     <div
                       key={currentMode}
                       role="tabpanel"
                       className="animate-panel-reveal min-h-[88px] mb-6"
                     >
                       {!isInside ? (
-                        <div className="rounded-xl border border-slate-800/80 bg-slate-900/40 p-4 sm:p-5">
-                          <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400 mb-2">
+                        <div className="rounded-xl bg-neutral-50 border-2 border-red-600 p-4 sm:p-5 shadow-sm">
+                          <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-yellow-400 text-black border border-black/15 font-mono text-[13px] sm:text-sm font-extrabold uppercase tracking-wider mb-3.5 shadow-sm">
                             What People Saw
                           </div>
-                          <p className="text-[16px] sm:text-[17px] text-slate-200 leading-[1.75]">
+                          <p className="text-[16px] sm:text-[17px] text-black font-normal leading-[1.78]">
                             {chapter.outsideView}
                           </p>
                         </div>
                       ) : (
-                        <div
-                          className="rounded-xl border p-4 sm:p-5"
-                          style={{
-                            borderColor: chapter.borderGlow,
-                            backgroundColor: 'rgba(11, 17, 32, 0.72)',
-                          }}
-                        >
-                          <div
-                            className="font-mono text-[11px] uppercase tracking-wider mb-3"
-                            style={{ color: chapter.accentHex }}
-                          >
+                        <div className="rounded-xl bg-neutral-50 border-2 border-red-600 p-4 sm:p-5 shadow-sm">
+                          <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-green-700 text-white font-mono text-[13px] sm:text-sm font-extrabold uppercase tracking-wider mb-3.5 shadow-sm">
                             What It Really Felt Like
                           </div>
-                          <div className="space-y-3.5 text-[16px] sm:text-[17px] text-slate-100 leading-[1.78]">
+                          <div className="space-y-3.5 text-[16px] sm:text-[17px] text-black font-normal leading-[1.78]">
                             {chapter.insideReality.map((paragraph, pIdx) => (
                               <p key={pIdx}>{paragraph}</p>
                             ))}
@@ -1284,19 +1210,13 @@ export default function App() {
                     </div>
 
                     {/* Subtle Footer Callout inside each card: "What Stayed With Me:" */}
-                    <div className="pt-4 border-t border-slate-800/80 flex items-start gap-3">
-                      <span
-                        className="mt-1.5 w-1.5 h-1.5 rounded-full shrink-0"
-                        style={{ backgroundColor: chapter.accentHex }}
-                      />
-                      <p className="text-[15px] sm:text-[16px] leading-relaxed text-slate-300">
-                        <span
-                          className="font-semibold mr-1.5"
-                          style={{ color: chapter.accentHex }}
-                        >
+                    <div className="pt-4 border-t border-slate-200 flex items-start gap-3">
+                      <span className="mt-2 w-2 h-2 rounded-full shrink-0 bg-red-600" />
+                      <p className="text-[15px] sm:text-[16px] leading-relaxed text-black">
+                        <span className="font-bold text-red-600 mr-1.5">
                           What Stayed With Me:
                         </span>
-                        <span className="text-slate-200">
+                        <span className="text-black">
                           {chapter.stayedWithMe}
                         </span>
                       </p>
@@ -1846,10 +1766,10 @@ const Visitor2026CardBuilder = () => {
       {/* TWO-PANEL RESPONSIVE LAYOUT: Controls (Left/Top) + Live Card Preview (Right/Bottom) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-7 items-start">
         {/* 2. INTERACTIVE CONTROLS PANEL */}
-        <div className="lg:col-span-7 space-y-6 rounded-2xl border border-slate-800/90 bg-[#0E1526]/90 p-5 sm:p-6 shadow-xl">
+        <div className="lg:col-span-7 space-y-6 rounded-2xl border-2 border-slate-200 bg-white p-5 sm:p-6 shadow-xl">
           {/* Curve Shape Selector (4 clickable cards with mini SVG previews) */}
           <div>
-            <label className="block font-mono text-xs uppercase tracking-wider text-slate-400 mb-3">
+            <label className="block font-mono text-xs font-bold uppercase tracking-wider text-black mb-3">
               1. Pick the curve that matches your year
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -1861,23 +1781,25 @@ const Visitor2026CardBuilder = () => {
                     type="button"
                     onClick={() => setSelectedCurveId(curve.id)}
                     aria-pressed={isSelected}
-                    className={`min-h-[76px] text-left p-3.5 rounded-xl border-2 transition-all flex items-center justify-between gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${
+                    className={`min-h-[76px] text-left p-3.5 rounded-xl border-2 transition-all flex items-center justify-between gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 ${
                       isSelected
-                        ? 'bg-slate-800/90 shadow-md'
-                        : 'bg-[#080D1A]/75 border-slate-800 hover:border-slate-700'
+                        ? 'bg-green-600 text-white border-red-600 shadow-md'
+                        : 'bg-white text-black border-slate-300 hover:border-slate-500'
                     }`}
-                    style={{
-                      borderColor: isSelected ? activeTheme.accent : undefined,
-                      boxShadow: isSelected
-                        ? `0 8px 24px -10px ${activeTheme.accentGlow}`
-                        : undefined,
-                    }}
                   >
                     <div className="min-w-0">
-                      <div className="text-[15px] font-semibold text-white leading-snug">
+                      <div
+                        className={`text-[15px] font-bold leading-snug ${
+                          isSelected ? 'text-white' : 'text-black'
+                        }`}
+                      >
                         {curve.name}
                       </div>
-                      <div className="text-xs text-slate-400 leading-snug mt-0.5">
+                      <div
+                        className={`text-xs leading-snug mt-0.5 ${
+                          isSelected ? 'text-green-50' : 'text-neutral-600'
+                        }`}
+                      >
                         {curve.desc}
                       </div>
                     </div>
@@ -1891,7 +1813,7 @@ const Visitor2026CardBuilder = () => {
                       <path
                         d={curve.svgPath}
                         fill="none"
-                        stroke={isSelected ? activeTheme.accent : '#64748B'}
+                        stroke={isSelected ? '#FFFFFF' : '#0F172A'}
                         strokeWidth="6"
                         strokeLinecap="round"
                       />
@@ -1906,7 +1828,7 @@ const Visitor2026CardBuilder = () => {
           <div>
             <label
               htmlFor="visitor-name-input"
-              className="block text-[15px] font-medium text-slate-200 mb-2"
+              className="block text-[15px] font-semibold text-black mb-2"
             >
               Your Name (optional)
             </label>
@@ -1917,7 +1839,7 @@ const Visitor2026CardBuilder = () => {
               value={visitorName}
               onChange={(e) => setVisitorName(e.target.value)}
               placeholder="e.g., Alex"
-              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-[#070B14] border border-slate-800 text-[16px] text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition-colors"
+              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 text-[16px] text-black placeholder-neutral-500 focus:outline-none focus:border-red-600 transition-colors"
             />
           </div>
 
@@ -1926,11 +1848,11 @@ const Visitor2026CardBuilder = () => {
             <div className="flex items-center justify-between gap-2 mb-2">
               <label
                 htmlFor="defining-moment-input"
-                className="text-[15px] font-medium text-slate-200"
+                className="text-[15px] font-semibold text-black"
               >
                 A moment from 2026 I'll always remember
               </label>
-              <span className="font-mono text-xs text-slate-500">
+              <span className="font-mono text-xs text-neutral-600">
                 {definingMoment.length}/90
               </span>
             </div>
@@ -1941,7 +1863,7 @@ const Visitor2026CardBuilder = () => {
               value={definingMoment}
               onChange={(e) => setDefiningMoment(e.target.value)}
               placeholder="e.g., A proud win, a trip, or a turning point..."
-              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-[#070B14] border border-slate-800 text-[16px] text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition-colors"
+              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 text-[16px] text-black placeholder-neutral-500 focus:outline-none focus:border-red-600 transition-colors"
             />
           </div>
 
@@ -1950,11 +1872,11 @@ const Visitor2026CardBuilder = () => {
             <div className="flex items-center justify-between gap-2 mb-2">
               <label
                 htmlFor="biggest-lesson-input"
-                className="text-[15px] font-medium text-slate-200"
+                className="text-[15px] font-semibold text-black"
               >
                 What's your biggest lesson from this year?
               </label>
-              <span className="font-mono text-xs text-slate-500">
+              <span className="font-mono text-xs text-neutral-600">
                 {biggestLesson.length}/90
               </span>
             </div>
@@ -1965,7 +1887,7 @@ const Visitor2026CardBuilder = () => {
               value={biggestLesson}
               onChange={(e) => setBiggestLesson(e.target.value)}
               placeholder="e.g., What 2026 taught you about life, work, or people..."
-              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-[#070B14] border border-slate-800 text-[16px] text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition-colors"
+              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 text-[16px] text-black placeholder-neutral-500 focus:outline-none focus:border-red-600 transition-colors"
             />
           </div>
 
@@ -1974,11 +1896,11 @@ const Visitor2026CardBuilder = () => {
             <div className="flex items-center justify-between gap-2 mb-2">
               <label
                 htmlFor="word-2027-input"
-                className="text-[15px] font-medium text-slate-200"
+                className="text-[15px] font-semibold text-black"
               >
                 One word I am taking into 2027
               </label>
-              <span className="font-mono text-xs text-slate-500">
+              <span className="font-mono text-xs text-neutral-600">
                 {wordFor2027.length}/24
               </span>
             </div>
@@ -1989,14 +1911,14 @@ const Visitor2026CardBuilder = () => {
               value={wordFor2027}
               onChange={(e) => setWordFor2027(e.target.value)}
               placeholder="e.g., GRATITUDE, PEACE, GROWTH..."
-              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-[#070B14] border border-slate-800 text-[16px] uppercase font-semibold tracking-wide text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition-colors"
+              className="w-full min-h-[46px] px-3.5 py-2.5 rounded-xl bg-white border-2 border-slate-300 text-[16px] uppercase font-bold tracking-wide text-black placeholder-neutral-500 focus:outline-none focus:border-red-600 transition-colors"
             />
           </div>
 
           {/* Card Color Theme Switcher (Responsive flex-wrap with zero text cutoff) */}
           <div>
-            <span className="flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-slate-400 mb-2.5">
-              <Palette className="w-3.5 h-3.5" />
+            <span className="flex items-center gap-1.5 font-mono text-xs font-bold uppercase tracking-wider text-black mb-2.5">
+              <Palette className="w-3.5 h-3.5 text-black" />
               <span>Card Color Theme</span>
             </span>
             <div className="flex flex-wrap gap-2.5">
@@ -2008,17 +1930,11 @@ const Visitor2026CardBuilder = () => {
                     type="button"
                     onClick={() => setSelectedThemeId(theme.id)}
                     aria-pressed={isSelected}
-                    className={`whitespace-nowrap px-4 py-2.5 min-h-[44px] rounded-xl border-2 text-sm font-medium inline-flex items-center gap-2 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${
+                    className={`whitespace-nowrap px-4 py-2.5 min-h-[44px] rounded-xl border-2 text-sm font-bold inline-flex items-center gap-2 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-yellow-400 ${
                       isSelected
-                        ? 'bg-slate-800/95 text-white shadow-md'
-                        : 'bg-[#080D1A]/75 border-slate-800 text-slate-300 hover:text-white hover:border-slate-700'
+                        ? 'bg-black text-white border-yellow-400 shadow-md'
+                        : 'bg-white text-black border-slate-300 hover:border-slate-500'
                     }`}
-                    style={{
-                      borderColor: isSelected ? theme.accent : undefined,
-                      boxShadow: isSelected
-                        ? `0 6px 20px -8px ${theme.accentGlow}`
-                        : undefined,
-                    }}
                   >
                     <span
                       className="w-3 h-3 rounded-full shrink-0"
@@ -2177,21 +2093,20 @@ const Visitor2026CardBuilder = () => {
             <button
               type="button"
               onClick={handleDownloadPng}
-              className="w-full min-h-[48px] px-5 py-3 rounded-xl font-semibold text-[15px] text-slate-950 flex items-center justify-center gap-2 shadow-lg transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
-              style={{
-                backgroundColor: savedPngFeedback
-                  ? '#4ADE80'
-                  : activeTheme.accent,
-              }}
+              className={`w-full min-h-[48px] px-5 py-3 rounded-xl font-bold text-[15px] flex items-center justify-center gap-2 shadow-lg transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white ${
+                savedPngFeedback
+                  ? 'bg-green-600 text-white border-2 border-green-700'
+                  : 'bg-yellow-400 hover:bg-yellow-300 text-red-600 border-2 border-red-600/30'
+              }`}
             >
               {savedPngFeedback ? (
                 <>
-                  <Check className="w-4 h-4 shrink-0" />
+                  <Check className="w-4 h-4 shrink-0 text-white" />
                   <span>Saved!</span>
                 </>
               ) : (
                 <>
-                  <Download className="w-4 h-4 shrink-0" />
+                  <Download className="w-4 h-4 shrink-0 text-red-600" />
                   <span>Download My 2026 Card (PNG)</span>
                 </>
               )}
@@ -2200,16 +2115,16 @@ const Visitor2026CardBuilder = () => {
             <button
               type="button"
               onClick={handleCopySummary}
-              className="w-full min-h-[46px] px-5 py-2.5 rounded-xl border border-slate-700/90 bg-slate-900/90 hover:bg-slate-800 text-slate-200 text-[15px] font-medium flex items-center justify-center gap-2 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+              className="w-full min-h-[46px] px-5 py-2.5 rounded-xl border border-green-700 bg-green-600 hover:bg-green-700 text-white text-[15px] font-bold flex items-center justify-center gap-2 transition-all active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-green-400"
             >
               {copiedFeedback ? (
                 <>
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span className="text-emerald-300">Copied!</span>
+                  <Check className="w-4 h-4 text-white shrink-0" />
+                  <span>Copied!</span>
                 </>
               ) : (
                 <>
-                  <Copy className="w-4 h-4 text-slate-400 shrink-0" />
+                  <Copy className="w-4 h-4 text-white shrink-0" />
                   <span>Copy Text Summary</span>
                 </>
               )}
